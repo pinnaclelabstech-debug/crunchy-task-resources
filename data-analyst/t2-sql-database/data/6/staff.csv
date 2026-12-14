@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Debolina Paul,1,Manager,2021-12-18
+2,Shreya Saha,1,Senior associate,2022-09-08
+3,Soumik Das,1,Associate,2022-04-28
+4,Arjun Kar,1,Associate,2020-05-02
+5,Saptarshi Khan,1,Associate,2022-02-03
+6,Ishita Ghosh,2,Manager,2024-05-18
+7,Tanushree Kar,2,Senior associate,2022-12-02
+8,Sourav Ali,2,Associate,2023-03-25
+9,Rajdeep Majumdar,2,Associate,2024-10-26
+10,Kaushik Pal,2,Associate,2022-11-24
+11,Subhajit Biswas,3,Manager,2020-05-11
+12,Riya Roy,3,Senior associate,2020-11-13
+13,Kaushik Bose,3,Associate,2020-02-17
+14,Faisal Halder,3,Associate,2022-10-01
+15,Aritra Majumdar,3,Associate,2020-12-20
+16,Tanushree Gupta,4,Manager,2024-12-28
+17,Priyanka Majumdar,4,Senior associate,2022-01-09
+18,Sohini Roy,4,Associate,2024-08-24
+19,Ayesha Biswas,4,Associate,2022-02-18
+20,Kunal Chatterjee,4,Associate,2021-04-16
+21,Sneha Mondal,5,Manager,2023-12-02
+22,Ishita Halder,5,Senior associate,2020-04-12
+23,Ankita Dutta,5,Associate,2024-07-25
+24,Kaushik Ghosh,5,Associate,2021-08-06
+25,Saptarshi Bose,5,Associate,2023-01-07
+26,Rimjhim Ali,6,Manager,2023-02-21
+27,Ankita Mukherjee,6,Senior associate,2023-10-25
+28,Rahul Sen,6,Associate,2022-06-22
+29,Saptarshi Roy,6,Associate,2021-01-22
+30,Subhajit Banerjee,6,Associate,2020-02-16
+31,Sneha Banerjee,7,Manager,2023-03-22
+32,Soumik Khan,7,Senior associate,2024-07-18
+33,Priyanka Majumdar,7,Associate,2023-10-27
+34,Sohini Mondal,7,Associate,2023-04-21
+35,Saptarshi Mukherjee,7,Associate,2023-03-09
+36,Imran Paul,8,Manager,2022-11-05
+37,Rimjhim Roy,8,Senior associate,2023-08-21
+38,Abhishek Khan,8,Associate,2020-06-26
+39,Vikram Pal,8,Associate,2021-03-09
+40,Vikram Mukherjee,8,Associate,2020-05-15

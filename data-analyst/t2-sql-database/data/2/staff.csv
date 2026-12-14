@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Rahul Sarkar,1,Manager,2023-09-24
+2,Priyanka Majumdar,1,Senior associate,2022-01-18
+3,Kunal Ali,1,Associate,2023-09-01
+4,Arnab Mondal,1,Associate,2021-01-06
+5,Imran Majumdar,1,Associate,2021-11-17
+6,Subhajit Chatterjee,2,Manager,2020-06-17
+7,Soumik Bose,2,Senior associate,2024-07-19
+8,Payel Majumdar,2,Associate,2023-11-26
+9,Aritra Biswas,2,Associate,2021-07-24
+10,Imran Sharma,2,Associate,2024-05-20
+11,Sayan Chakraborty,3,Manager,2021-09-05
+12,Ananya Sarkar,3,Senior associate,2023-07-25
+13,Moumita Pal,3,Associate,2020-10-25
+14,Shreya Sarkar,3,Associate,2022-10-03
+15,Moumita Sharma,3,Associate,2024-02-24
+16,Ayesha Halder,4,Manager,2023-08-21
+17,Sourav Nandi,4,Senior associate,2022-07-20
+18,Abhishek Roy,4,Associate,2021-07-17
+19,Ananya Chakraborty,4,Associate,2023-02-18
+20,Aritra Paul,4,Associate,2021-03-02
+21,Ayesha Dutta,5,Manager,2023-12-06
+22,Debolina Bose,5,Senior associate,2021-10-14
+23,Faisal Biswas,5,Associate,2021-12-26
+24,Vikram Mukherjee,5,Associate,2021-11-15
+25,Rahul Mondal,5,Associate,2022-07-28
+26,Kaushik Majumdar,6,Manager,2022-12-11
+27,Subhajit Sen,6,Senior associate,2023-06-06
+28,Sohini Biswas,6,Associate,2024-01-28
+29,Arnab Paul,6,Associate,2024-06-04
+30,Rimjhim Biswas,6,Associate,2022-12-17
+31,Ishita Mukherjee,7,Manager,2024-07-28
+32,Soumik Mukherjee,7,Senior associate,2023-06-19
+33,Puja Ali,7,Associate,2020-11-21
+34,Nandini Banerjee,7,Associate,2023-01-18
+35,Subhajit Paul,7,Associate,2020-04-14
+36,Subhajit Sen,8,Manager,2020-04-21
+37,Ananya Nandi,8,Senior associate,2024-09-26
+38,Puja Paul,8,Associate,2023-01-13
+39,Nandini Bose,8,Associate,2022-08-06
+40,Sourav Banerjee,8,Associate,2022-10-10

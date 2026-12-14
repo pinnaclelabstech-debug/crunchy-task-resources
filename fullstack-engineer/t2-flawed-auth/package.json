@@ -1,0 +1,14 @@
+{
+  "name": "quickdesk-flawed-auth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crunchy Code Full Stack Engineer T2: a deliberately flawed auth service. Local use only.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Hot desk day pass,Day pass,350
+2,Hot desk monthly,Monthly,5500
+3,Dedicated desk monthly,Monthly,8000
+4,Private cabin (4 seats) monthly,Monthly,26000
+5,Meeting room (1 hour),Hourly,600
+6,Conference room (1 hour),Hourly,1200
+7,Event space (half day),Events,8000
+8,Virtual office address,Services,1500
+9,Locker monthly,Add-ons,400
+10,Printing credits,Add-ons,200
+11,Night pass,Day pass,300
+12,Weekend pass,Day pass,500

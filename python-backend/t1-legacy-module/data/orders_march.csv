@@ -1,0 +1,703 @@
+order_id,order_date,customer_id,product,category,unit_price,quantity,payment_mode
+B1001,2026-03-13,C086,Mustard oil 1L,food,189,2,UPI
+B1002,2026-03-01,C064,Masala chai 250g,food,145,2,UPI
+B1002,2026-03-01,C064,Printing service,services,2,40,UPI
+B1002,2026-03-01,C064,Spiral notebook,stationery,Rs.65,3,CASH
+B1003,2026-03-02,C069,A4 paper ream,stationery,310,12,UPI
+B1004,2026-03-22,C024,Masala chai 250g,food,145,3,upi
+B1004,2026-03-22,C024,USB-C cable,electronics,249,2,CASH
+B1005,2026-03-26,C017,Masala chai 250g,food,145,3,CASH
+B1005,26/03/2026,C017,USB-C cable,electronics,249,3,cash
+B1005,2026-03-26,C017,A4 paper ream,stationery,310,2,card
+B1006,2026-03-18,C055,A4 paper ream,stationery,310,1,CARD
+B1006,2026-03-18,C055,Power bank 10000mAh,electronics,"1,199",3,CASH
+B1006,2026-03-18,C055,Basmati rice 5kg,food,620,1,UPI
+B1007,2026-03-27,C115,A4 paper ream,stationery,310,2,CASH
+B1007,2026-03-27,C115,Printing service,services,2,88,UPI
+B1008,2026-03-02,C131,Printing service,services,2,190,CARD
+B1008,02/03/2026,C131,USB-C cable,electronics,249,2,UPI
+B1008,02/03/2026,C131,Power bank 10000mAh,electronics,"1,199",3,UPI
+B1009,2026-03-10,C019,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1010,2026-03-01,C051,Power bank 10000mAh,Electronics,"1,199",1,UPI
+B1010,2026-03-01,C051,LED bulb 9W,Electronics,99,2,CARD
+B1011,2026-03-20,C007,LED bulb 9W,electronics,Rs.99,3,CASH
+B1011,2026-03-20,C007,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1012,2026-03-01,C080,Gel pen box,stationery,120,2,CARD
+B1013,17/03/2026,C046,Basmati rice 5kg,food,620,1,UPI
+B1014,27/03/2026,C004,Gel pen box,stationery,120,1,UPI
+B1015,2026-03-29,C005,Gel pen box,stationery,120,2,UPI
+B1016,2026-03-25,C136,Power bank 10000mAh,electronics,"1,199",3,CASH
+B1016,25/03/2026,C136,Masala chai 250g,food,145,5,CARD
+B1017,2026-03-09,C074,Basmati rice 5kg,food,620,5,UPI
+B1018,2026-03-12,C060,USB-C cable,Electronics,249,2,CARD
+B1019,20/03/2026,C095,Mustard oil 1L,food,189,2,UPI
+B1020,2026-03-02,C031,USB-C cable,electronics,249,2,UPI
+B1020,2026-03-02,C031,Masala chai 250g,food,145,1,UPI
+B1020,2026-03-02,C031,Mustard oil 1L,food,189,2,UPI
+B1021,2026-03-13,C099,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1022,06/03/2026,C075,Mustard oil 1L,food,189,3,CASH
+B1023,01/03/2026,C021,Gel pen box,stationery,120,5,CASH
+B1024,2026-03-12,C002,Basmati rice 5kg,food,620,1,CASH
+B1024,12/03/2026,C002,Gel pen box,stationery,120,1,UPI
+B1025,06/03/2026,C118,LED bulb 9W,electronics,99,1,CARD
+B1026,15/03/2026,C123,USB-C cable,electronics,249,2,UPI
+B1027,15/03/2026,C040,Spiral notebook,stationery,65,1,CARD
+B1027,2026-03-15,C040,A4 paper ream,stationery,310,1,UPI
+B1028,14/03/2026,C018,LED bulb 9W,electronics,99,2,UPI
+B1028,14/03/2026,C018,Masala chai 250g,food,145,5,UPI
+B1029,2026-03-08,C107,Gel pen box,stationery,120,1,CASH
+B1029,08/03/2026,C107,Lamination,services,30,2,UPI
+B1030,2026-03-28,C121,LED bulb 9W,electronics,99,2,UPI
+B1031,14/03/2026,C030,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1032,2026-03-17,C009,Spiral notebook,stationery,65,2,UPI
+B1032,17/03/2026,C009,A4 paper ream,stationery,310,20,UPI
+B1033,2026-03-23,C131,Power bank 10000mAh,electronics,"1,199",3,CASH
+B1034,2026-03-20,C054,Mustard oil 1L,food,189,1,UPI
+B1034,20/03/2026,C054,Mustard oil 1L,food,189,10,CARD
+B1034,20/03/2026,C054,Masala chai 250g,food,145,5,CARD
+B1035,2026-03-08,C076,Masala chai 250g,food,145,20,CASH
+B1035,2026-03-08,C076,Gel pen box,Stationery,120,1,UPI
+B1036,21/03/2026,C116,Mustard oil 1L,food,189,1,UPI
+B1036,2026-03-21,C116,Mustard oil 1L,food,189,2,UPI
+B1037,25/03/2026,C027,Gel pen box,stationery,120,1,CARD
+B1037,25/03/2026,C027,Printing service,services,2,237,UPI
+B1037,25/03/2026,C027,Masala chai 250g,food,145,1,UPI
+B1038,22/03/2026,C070,Printing service,services,2,16,UPI
+B1039,11/03/2026,C049,A4 paper ream,stationery,310,3,UPI
+B1039,11/03/2026,C049,Mustard oil 1L,food,189,5,CARD
+B1040,2026-03-07,C094,Mustard oil 1L,food,189,2,CARD
+B1040,2026-03-07,C094,Masala chai 250g,food,145,2,UPI
+B1041,2026-03-17,C001,LED bulb 9W,electronics,99,5,CARD
+B1041,17/03/2026,C001,Basmati rice 5kg,food,620,3,CASH
+B1042,14/03/2026,C122,Basmati rice 5kg,food,620,1,CARD
+B1042,14/03/2026,C122,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1043,2026-03-31,C056,Gel pen box,stationery,120,1,CARD
+B1043,2026-03-31,C056,Basmati rice 5kg,food,620,1,CARD
+B1044,2026-03-19,C058,LED bulb 9W,electronics,99,1,UPI
+B1045,23/03/2026,C050,Basmati rice 5kg,food,620,1,UPI
+B1045,2026-03-23,C050,Basmati rice 5kg,food,620,2,upi
+B1046,2026-03-31,C132,Printing service,services,2,187,CASH
+B1046,2026-03-31,C132,Basmati rice 5kg,food,620,3,CASH
+B1047,2026-03-12,C042,Printing service,services,2,74,UPI
+B1047,2026-03-12,C042,Masala chai 250g,food,145,3,UPI
+B1047,12/03/2026,C042,A4 paper ream,stationery,310,1,UPI
+B1048,06/03/2026,C113,Gel pen box,stationery,120,5,UPI
+B1049,2026-03-26,C037,Masala chai 250g,food,145,1,CASH
+B1049,2026-03-26,C037,Printing service,services,2,260,UPI
+B1050,13/03/2026,C015,Printing service,services,2,264,UPI
+B1051,2026-03-28,C021,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1052,29/03/2026,C002,USB-C cable,electronics,249,2,UPI
+B1052,29/03/2026,C002,Printing service,services,2,55,CARD
+B1053,2026-03-30,C135,USB-C cable,electronics,249,1,CARD
+B1054,2026-03-31,C054,USB-C cable,electronics,249,5,UPI
+B1054,2026-03-31,C054,Masala chai 250g,food,145,3,upi
+B1054,31/03/2026,C054,Masala chai 250g,Food,145,3,UPI
+B1055,2026-03-18,C068,Lamination,services,30,1,UPI
+B1055,18/03/2026,C068,Basmati rice 5kg,food,620,1,CARD
+B1056,2026-03-26,C110,Masala chai 250g,food,145,2,CARD
+B1057,13/03/2026,C053,Lamination,services,30,15,upi
+B1058,2026-03-14,C100,Masala chai 250g,food,145,1,CARD
+B1058,2026-03-14,C100,LED bulb 9W,electronics,99,2,UPI
+B1058,2026-03-14,C100,Basmati rice 5kg,food,620,12,UPI
+B1059,2026-03-31,C135,Spiral notebook,stationery,Rs.65,5,UPI
+B1059,2026-03-31,C135,Basmati rice 5kg,food,620,2,CASH
+B1059,2026-03-31,C135,Lamination,services,Rs.30,2,UPI
+B1060,2026-03-02,C050,Mustard oil 1L,food,189,2,cash
+B1060,2026-03-02,C050,Mustard oil 1L,food,189,5,UPI
+B1061,2026-03-28,C032,Lamination,services,30,1,CASH
+B1061,2026-03-28,C032,Printing service,services,2,234,CARD
+B1062,2026-03-22,C101,Printing service,services,2,121,card
+B1063,2026-03-13,C022,Gel pen box,stationery,120,2,CASH
+B1064,21/03/2026,C072,Lamination,services,30,2,UPI
+B1064,2026-03-21,C072,Mustard oil 1L,food,189,5,UPI
+B1065,2026-03-07,C116,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1066,2026-03-01,C078,USB-C cable,electronics,249,1,UPI
+B1066,01/03/2026,C078,Basmati rice 5kg,food,620,1,UPI
+B1067,2026-03-03,C114,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1067,2026-03-03,C114,Basmati rice 5kg,food,620,5,CASH
+B1068,04/03/2026,C028,Lamination,services,30,3,CARD
+B1068,2026-03-04,C028,Power bank 10000mAh,electronics,"1,199",12,UPI
+B1069,2026-03-14,C114,Spiral notebook,stationery,65,1,UPI
+B1069,14/03/2026,C114,Mustard oil 1L,food,189,1,UPI
+B1070,2026-03-01,C065,Lamination,services,30,2,CASH
+B1070,2026-03-01,C065,Gel pen box,stationery,120,1,UPI
+B1071,15/03/2026,C080,LED bulb 9W,electronics,99,2,UPI
+B1072,04/03/2026,C135,Spiral notebook,stationery,65,1,CASH
+B1072,04/03/2026,C135,LED bulb 9W,electronics,99,2,upi
+B1073,2026-03-20,C131,Gel pen box,stationery,120,12,CARD
+B1073,2026-03-20,C131,A4 paper ream,stationery,310,1,UPI
+B1073,20/03/2026,C131,Basmati rice 5kg,food,620,2,CARD
+B1074,2026-03-25,C011,Spiral notebook,stationery,65,5,UPI
+B1074,2026-03-25,C011,Power bank 10000mAh,electronics,"1,199",2,CASH
+B1075,2026-03-20,C140,Gel pen box,Stationery,120,1,UPI
+B1076,2026-03-13,C122,Printing service,services,2,29,UPI
+B1076,2026-03-13,C122,Printing service,services,2,121,UPI
+B1077,2026-03-09,C094,A4 paper ream,stationery,310,5,UPI
+B1078,02/03/2026,C082,LED bulb 9W,electronics,99,3,UPI
+B1078,2026-03-02,C082,A4 paper ream,stationery,310,2,UPI
+B1078,2026-03-02,C082,Printing service,services,2,74,UPI
+B1079,2026-03-17,C002,LED bulb 9W,electronics,99,3,UPI
+B1080,2026-03-27,C018,USB-C cable,electronics,249,5,UPI
+B1080,27/03/2026,C018,Masala chai 250g,food,145,5,UPI
+B1081,19/03/2026,C079,Spiral notebook,stationery,65,10,CARD
+B1082,2026-03-02,C037,Basmati rice 5kg,food,620,1,CARD
+B1082,2026-03-02,C037,A4 paper ream,stationery,310,1,CASH
+B1083,2026-03-06,C111,LED bulb 9W,electronics,99,20,UPI
+B1083,2026-03-06,C111,USB-C cable,electronics,249,5,upi
+B1084,2026-03-19,C066,USB-C cable,electronics,249,2,UPI
+B1084,19/03/2026,C066,LED bulb 9W,electronics,99,1,CARD
+B1085,06/03/2026,C078,Gel pen box,stationery,120,3,CASH
+B1086,2026-03-14,C060,Spiral notebook,stationery,65,1,upi
+B1086,14/03/2026,C060,A4 paper ream,stationery,310,2,CARD
+B1087,2026-03-13,C128,Spiral notebook,stationery,65,2,UPI
+B1088,31/03/2026,C136,Basmati rice 5kg,food,620,1,UPI
+B1089,05/03/2026,C120,Lamination,services,30,2,CARD
+B1090,10/03/2026,C030,Spiral notebook,stationery,65,15,CARD
+B1090,10/03/2026,C030,USB-C cable,electronics,249,1,UPI
+B1090,2026-03-10,C030,USB-C cable,electronics,249,2,UPI
+B1091,14/03/2026,C060,Printing service,services,2,59,UPI
+B1091,2026-03-14,C060,Gel pen box,stationery,120,1,UPI
+B1091,14/03/2026,C060,Gel pen box,stationery,120,3,upi
+B1092,2026-03-29,C095,Lamination,Services,Rs.30,2,CASH
+B1093,2026-03-15,C068,Gel pen box,stationery,120,1,CARD
+B1094,2026-03-25,C085,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1095,2026-03-24,C052,Gel pen box,stationery,120,1,UPI
+B1096,2026-03-14,C095,Spiral notebook,stationery,65,10,UPI
+B1097,25/03/2026,C045,Power bank 10000mAh,electronics,"Rs.1,199",2,card
+B1098,2026-03-08,C019,A4 paper ream,stationery,310,3,CARD
+B1098,2026-03-08,C019,Lamination,services,30,1,UPI
+B1099,10/03/2026,C104,Mustard oil 1L,food,189,2,CASH
+B1100,14/03/2026,C034,LED bulb 9W,electronics,99,1,CASH
+B1101,03/03/2026,C055,Printing service,services,2,86,CASH
+B1102,27/03/2026,C092,A4 paper ream,stationery,310,1,UPI
+B1103,2026-03-31,C127,Gel pen box,stationery,120,1,UPI
+B1103,2026-03-31,C127,Gel pen box,stationery,120,2,CARD
+B1104,06/03/2026,C083,Gel pen box,stationery,120,2,UPI
+B1104,2026-03-06,C083,Spiral notebook,stationery,65,1,CASH
+B1105,2026-03-05,C090,Printing service,services,2,77,UPI
+B1106,2026-03-08,C071,Power bank 10000mAh,electronics,"1,199",3,UPI
+B1106,08/03/2026,C071,Lamination,services,30,1,UPI
+B1107,2026-03-05,C073,Lamination,services,30,1,CASH
+B1108,02/03/2026,C057,USB-C cable,electronics,249,5,upi
+B1108,2026-03-02,C057,A4 paper ream,stationery,310,5,CASH
+B1109,2026-03-27,C136,Mustard oil 1L,food,189,2,CASH
+B1110,18/03/2026,C049,Gel pen box,stationery,120,5,UPI
+B1110,2026-03-18,C049,LED bulb 9W,electronics,Rs.99,3,UPI
+B1111,2026-03-22,C067,USB-C cable,electronics,249,2,UPI
+B1112,2026-03-09,C131,Lamination,services,30,3,CARD
+B1113,13/03/2026,C012,Printing service,services,2,206,UPI
+B1114,2026-03-31,C085,Mustard oil 1L,food,189,1,CASH
+B1114,31/03/2026,C085,Basmati rice 5kg,food,620,1,UPI
+B1115,2026-03-15,C063,Spiral notebook,stationery,65,5,CARD
+B1115,2026-03-15,C063,Spiral notebook,stationery,65,1,CASH
+B1116,12/03/2026,C134,Lamination,services,30,1,CASH
+B1116,2026-03-12,C134,Spiral notebook,stationery,65,1,CASH
+B1117,30/03/2026,C101,Masala chai 250g,food,145,2,UPI
+B1118,10/03/2026,C108,Masala chai 250g,food,Rs.145,2,UPI
+B1118,2026-03-10,C108,Masala chai 250g,food,145,2,CARD
+B1119,2026-03-18,C130,LED bulb 9W,electronics,99,2,UPI
+B1119,18/03/2026,C130,USB-C cable,electronics,249,1,UPI
+B1120,2026-03-31,C008,Basmati rice 5kg,food,620,1,upi
+B1120,2026-03-31,C008,LED bulb 9W,electronics,99,2,UPI
+B1120,2026-03-31,C008,LED bulb 9W,electronics,Rs.99,5,UPI
+B1121,12/03/2026,C071,Spiral notebook,stationery,65,2,UPI
+B1122,2026-03-03,C023,Printing service,services,2,112,UPI
+B1122,03/03/2026,C023,Mustard oil 1L,food,189,2,UPI
+B1123,21/03/2026,C018,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1123,21/03/2026,C018,A4 paper ream,stationery,310,1,UPI
+B1123,2026-03-21,C018,Lamination,services,30,1,UPI
+B1124,2026-03-22,C138,Masala chai 250g,food,145,1,CASH
+B1124,2026-03-22,C138,A4 paper ream,stationery,310,2,UPI
+B1125,29/03/2026,C031,Basmati rice 5kg,food,620,3,CARD
+B1125,29/03/2026,C031,Lamination,services,30,5,UPI
+B1125,29/03/2026,C031,Mustard oil 1L,food,189,5,CARD
+B1126,31/03/2026,C035,Gel pen box,stationery,120,1,UPI
+B1127,2026-03-19,C049,LED bulb 9W,electronics,99,1,upi
+B1127,19/03/2026,C049,LED bulb 9W,electronics,Rs.99,1,UPI
+B1128,2026-03-18,C131,Masala chai 250g,food,145,5,upi
+B1129,06/03/2026,C026,Gel pen box,stationery,120,5,UPI
+B1130,2026-03-04,C027,Basmati rice 5kg,food,620,1,UPI
+B1131,04/03/2026,C095,A4 paper ream,stationery,310,5,UPI
+B1131,2026-03-04,C095,Lamination,services,30,1,UPI
+B1132,03/03/2026,C039,USB-C cable,electronics,Rs.249,1,CARD
+B1132,2026-03-03,C039,Lamination,services,30,1,UPI
+B1133,18/03/2026,C102,Mustard oil 1L,food,189,3,upi
+B1134,2026-03-02,C018,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1135,2026-03-01,C093,LED bulb 9W,electronics,99,1,CASH
+B1135,2026-03-01,C093,Basmati rice 5kg,food,620,2,CASH
+B1135,2026-03-01,C093,Mustard oil 1L,food,189,5,UPI
+B1136,04/03/2026,C004,Masala chai 250g,food,145,2,UPI
+B1137,2026-03-08,C118,LED bulb 9W,electronics,99,2,CASH
+B1138,2026-03-30,C014,Basmati rice 5kg,food,620,1,UPI
+B1139,2026-03-19,C131,Printing service,services,2,277,UPI
+B1139,2026-03-19,C131,Masala chai 250g,food,145,3,CARD
+B1140,2026-03-16,C068,Spiral notebook,stationery,65,2,UPI
+B1141,21/03/2026,C101,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1142,2026-03-06,C045,Printing service,services,2,259,UPI
+B1142,2026-03-06,C045,A4 paper ream,stationery,310,5,UPI
+B1143,2026-03-02,C086,Basmati rice 5kg,food,620,3,UPI
+B1143,2026-03-02,C086,Lamination,services,30,2,CASH
+B1144,2026-03-14,C015,LED bulb 9W,electronics,99,1,CASH
+B1144,2026-03-14,C015,A4 paper ream,stationery,310,5,upi
+B1144,2026-03-14,C015,Mustard oil 1L,food,189,3,CASH
+B1145,11/03/2026,C057,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1145,2026-03-11,C057,Spiral notebook,stationery,65,1,cash
+B1146,2026-03-01,C095,USB-C cable,electronics,249,1,CARD
+B1146,2026-03-01,C095,Lamination,services,30,5,CASH
+B1147,2026-03-27,C091,LED bulb 9W,electronics,99,3,UPI
+B1147,2026-03-27,C091,Gel pen box,stationery,120,3,UPI
+B1148,2026-03-25,C085,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1148,25/03/2026,C085,Printing service,services,2,72,CARD
+B1149,2026-03-12,C049,Lamination,Services,30,3,CARD
+B1149,2026-03-12,C049,A4 paper ream,stationery,310,3,UPI
+B1149,12/03/2026,C049,Basmati rice 5kg,food,620,1,CASH
+B1150,2026-03-12,C004,USB-C cable,electronics,249,1,UPI
+B1151,31/03/2026,C048,A4 paper ream,stationery,310,2,UPI
+B1151,2026-03-31,C048,LED bulb 9W,electronics,99,2,UPI
+B1152,2026-03-04,C043,Lamination,services,30,20,CASH
+B1152,2026-03-04,C043,Mustard oil 1L,food,189,1,CARD
+B1152,04/03/2026,C043,Printing service,services,2,284,CASH
+B1153,2026-03-23,C077,Masala chai 250g,food,145,10,UPI
+B1153,23/03/2026,C077,Mustard oil 1L,food,189,1,CASH
+B1154,2026-03-19,C082,Mustard oil 1L,food,189,1,UPI
+B1155,2026-03-18,C043,Basmati rice 5kg,food,620,2,UPI
+B1155,2026-03-18,C043,Mustard oil 1L,Food,189,1,upi
+B1156,2026-03-08,C006,A4 paper ream,stationery,310,1,card
+B1156,08/03/2026,C006,Spiral notebook,stationery,65,1,CASH
+B1157,2026-03-23,C086,LED bulb 9W,electronics,Rs.99,3,UPI
+B1157,2026-03-23,C086,Masala chai 250g,food,145,2,CASH
+B1158,30/03/2026,C135,Basmati rice 5kg,food,620,1,cash
+B1158,30/03/2026,C135,LED bulb 9W,electronics,99,5,upi
+B1159,2026-03-27,C005,Basmati rice 5kg,food,620,20,CARD
+B1159,27/03/2026,C005,Lamination,services,30,2,UPI
+B1159,2026-03-27,C005,USB-C cable,electronics,249,10,UPI
+B1160,2026-03-06,C076,Masala chai 250g,food,Rs.145,2,UPI
+B1161,09/03/2026,C118,Spiral notebook,stationery,65,1,upi
+B1162,2026-03-22,C120,Printing service,services,2,71,UPI
+B1163,25/03/2026,C062,LED bulb 9W,electronics,99,5,UPI
+B1164,2026-03-22,C047,LED bulb 9W,electronics,99,1,UPI
+B1165,2026-03-04,C105,A4 paper ream,stationery,Rs.310,1,UPI
+B1165,2026-03-04,C105,Spiral notebook,stationery,65,2,UPI
+B1166,2026-03-09,C092,USB-C cable,electronics,249,2,CASH
+B1167,17/03/2026,C123,Mustard oil 1L,food,189,1,CARD
+B1167,2026-03-17,C123,USB-C cable,electronics,249,1,UPI
+B1168,2026-03-04,C089,USB-C cable,electronics,249,1,UPI
+B1168,04/03/2026,C089,Printing service,services,2,75,CARD
+B1169,13/03/2026,C011,Power bank 10000mAh,electronics,"1,199",2,CASH
+B1169,2026-03-13,C011,Mustard oil 1L,food,189,5,CARD
+B1169,2026-03-13,C011,LED bulb 9W,electronics,99,1,UPI
+B1170,18/03/2026,C126,Lamination,services,30,5,UPI
+B1170,2026-03-18,C126,Gel pen box,stationery,120,1,UPI
+B1170,18/03/2026,C126,Spiral notebook,Stationery,65,3,UPI
+B1171,21/03/2026,C068,Basmati rice 5kg,food,620,3,CARD
+B1171,2026-03-21,C068,LED bulb 9W,electronics,99,1,CASH
+B1172,03/03/2026,C099,LED bulb 9W,electronics,99,1,UPI
+B1173,31/03/2026,C102,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1173,2026-03-31,C102,Masala chai 250g,food,145,1,UPI
+B1174,2026-03-22,C029,Mustard oil 1L,food,189,1,card
+B1175,2026-03-05,C032,LED bulb 9W,electronics,Rs.99,1,UPI
+B1176,2026-03-27,C085,Gel pen box,stationery,120,2,cash
+B1176,2026-03-27,C085,Gel pen box,stationery,120,1,UPI
+B1177,2026-03-02,C013,A4 paper ream,stationery,310,2,UPI
+B1177,2026-03-02,C013,Mustard oil 1L,food,189,1,card
+B1178,17/03/2026,C050,Basmati rice 5kg,food,620,10,CASH
+B1179,2026-03-05,C066,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1179,05/03/2026,C066,Mustard oil 1L,food,189,20,UPI
+B1180,2026-03-15,C057,LED bulb 9W,electronics,99,1,CARD
+B1181,2026-03-12,C038,Mustard oil 1L,food,189,3,cash
+B1181,2026-03-12,C038,Power bank 10000mAh,electronics,"1,199",3,cash
+B1181,12/03/2026,C038,Power bank 10000mAh,Electronics,"1,199",1,UPI
+B1182,2026-03-18,C013,Spiral notebook,stationery,Rs.65,2,UPI
+B1182,18/03/2026,C013,Lamination,services,30,1,UPI
+B1182,2026-03-18,C013,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1183,10/03/2026,C052,A4 paper ream,stationery,310,2,UPI
+B1183,2026-03-10,C052,Masala chai 250g,Food,145,15,CASH
+B1184,18/03/2026,C056,A4 paper ream,stationery,310,2,CARD
+B1185,22/03/2026,C090,Basmati rice 5kg,food,620,3,UPI
+B1186,2026-03-19,C028,USB-C cable,electronics,249,1,UPI
+B1187,2026-03-24,C023,Lamination,services,30,2,upi
+B1188,2026-03-28,C033,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1188,2026-03-28,C033,Printing service,services,2,173,CASH
+B1188,28/03/2026,C033,Spiral notebook,stationery,65,1,UPI
+B1189,2026-03-24,C012,Power bank 10000mAh,electronics,"1,199",15,UPI
+B1189,2026-03-24,C012,Lamination,Services,30,2,CARD
+B1190,12/03/2026,C086,Mustard oil 1L,food,189,1,UPI
+B1191,2026-03-17,C028,A4 paper ream,stationery,310,5,UPI
+B1192,2026-03-13,C113,A4 paper ream,stationery,310,2,CASH
+B1193,2026-03-11,C126,Mustard oil 1L,food,189,1,CASH
+B1193,2026-03-11,C126,Lamination,Services,Rs.30,1,UPI
+B1194,21/03/2026,C074,Mustard oil 1L,food,189,1,CASH
+B1195,2026-03-03,C005,Basmati rice 5kg,food,620,15,CASH
+B1195,03/03/2026,C005,LED bulb 9W,electronics,99,1,UPI
+B1196,2026-03-14,C123,LED bulb 9W,electronics,99,1,CARD
+B1197,2026-03-23,C044,Masala chai 250g,Food,145,2,UPI
+B1198,2026-03-22,C067,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1198,2026-03-22,C067,Spiral notebook,stationery,65,1,cash
+B1199,2026-03-05,C107,USB-C cable,electronics,249,5,CASH
+B1199,2026-03-05,C107,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1199,05/03/2026,C107,Spiral notebook,stationery,65,1,CARD
+B1200,2026-03-10,C115,Power bank 10000mAh,electronics,"1,199",5,UPI
+B1201,2026-03-24,C049,A4 paper ream,stationery,310,2,UPI
+B1202,2026-03-03,C100,Printing service,services,2,10,CARD
+B1203,2026-03-25,C020,Basmati rice 5kg,food,620,1,CARD
+B1203,2026-03-25,C020,Lamination,Services,30,5,UPI
+B1203,2026-03-25,C020,LED bulb 9W,electronics,99,3,UPI
+B1204,2026-03-12,C061,LED bulb 9W,electronics,99,1,CASH
+B1205,2026-03-16,C045,Mustard oil 1L,food,189,5,UPI
+B1206,2026-03-14,C126,Masala chai 250g,food,145,2,upi
+B1207,25/03/2026,C075,Mustard oil 1L,food,189,5,UPI
+B1207,2026-03-25,C075,Basmati rice 5kg,food,620,1,CARD
+B1208,2026-03-07,C084,Printing service,services,2,31,upi
+B1209,2026-03-01,C072,Spiral notebook,stationery,65,3,UPI
+B1209,01/03/2026,C072,A4 paper ream,stationery,310,5,CASH
+B1210,2026-03-17,C045,Lamination,services,30,1,upi
+B1210,17/03/2026,C045,Gel pen box,stationery,120,5,UPI
+B1211,2026-03-29,C069,USB-C cable,electronics,249,2,UPI
+B1212,15/03/2026,C107,A4 paper ream,stationery,310,1,UPI
+B1213,2026-03-04,C001,USB-C cable,electronics,249,2,UPI
+B1214,2026-03-26,C021,LED bulb 9W,electronics,99,5,UPI
+B1215,13/03/2026,C082,USB-C cable,electronics,249,3,CASH
+B1215,2026-03-13,C082,Lamination,services,30,1,UPI
+B1216,03/03/2026,C034,Mustard oil 1L,food,189,5,UPI
+B1216,03/03/2026,C034,Gel pen box,stationery,120,3,UPI
+B1216,2026-03-03,C034,Lamination,services,30,1,CASH
+B1217,2026-03-09,C087,Spiral notebook,stationery,65,15,upi
+B1218,2026-03-17,C040,Masala chai 250g,food,145,2,CARD
+B1219,04/03/2026,C003,LED bulb 9W,electronics,99,5,CARD
+B1220,2026-03-25,C105,LED bulb 9W,electronics,99,20,UPI
+B1221,2026-03-14,C113,LED bulb 9W,electronics,99,3,UPI
+B1222,14/03/2026,C018,Spiral notebook,stationery,65,2,CARD
+B1222,14/03/2026,C018,Masala chai 250g,food,145,15,UPI
+B1223,2026-03-19,C049,Power bank 10000mAh,electronics,"1,199",5,cash
+B1224,2026-03-04,C056,USB-C cable,electronics,249,2,UPI
+B1224,2026-03-04,C056,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1225,25/03/2026,C101,Spiral notebook,stationery,Rs.65,2,upi
+B1225,2026-03-25,C101,Power bank 10000mAh,electronics,"1,199",2,upi
+B1226,2026-03-31,C128,LED bulb 9W,electronics,99,5,UPI
+B1227,2026-03-17,C010,USB-C cable,electronics,249,2,UPI
+B1228,18/03/2026,C035,USB-C cable,electronics,249,3,UPI
+B1228,18/03/2026,C035,A4 paper ream,stationery,310,3,UPI
+B1228,18/03/2026,C035,Lamination,services,30,2,CARD
+B1229,26/03/2026,C084,Gel pen box,stationery,120,3,UPI
+B1230,20/03/2026,C102,Power bank 10000mAh,electronics,"1,199",2,upi
+B1231,2026-03-07,C051,Printing service,services,2,149,UPI
+B1231,2026-03-07,C051,Basmati rice 5kg,food,620,2,CASH
+B1232,01/03/2026,C046,Masala chai 250g,food,145,1,UPI
+B1232,01/03/2026,C046,Gel pen box,Stationery,120,2,CASH
+B1233,16/03/2026,C118,LED bulb 9W,electronics,99,3,CARD
+B1234,2026-03-19,C060,A4 paper ream,stationery,310,2,UPI
+B1235,2026-03-29,C022,Gel pen box,stationery,Rs.120,2,CASH
+B1235,29/03/2026,C022,Basmati rice 5kg,food,620,1,upi
+B1236,2026-03-03,C078,Basmati rice 5kg,food,620,1,UPI
+B1237,2026-03-25,C046,Gel pen box,stationery,120,1,CARD
+B1237,2026-03-25,C046,Basmati rice 5kg,food,620,1,UPI
+B1238,2026-03-08,C066,USB-C cable,electronics,249,1,UPI
+B1239,2026-03-15,C077,USB-C cable,electronics,249,3,UPI
+B1240,17/03/2026,C139,LED bulb 9W,electronics,99,1,CARD
+B1241,2026-03-08,C018,USB-C cable,electronics,249,3,CASH
+B1241,2026-03-08,C018,Basmati rice 5kg,food,620,1,UPI
+B1242,2026-03-20,C119,Printing service,services,2,112,UPI
+B1242,2026-03-20,C119,Basmati rice 5kg,food,620,1,UPI
+B1242,20/03/2026,C119,LED bulb 9W,electronics,99,1,UPI
+B1243,2026-03-24,C046,Masala chai 250g,food,145,1,UPI
+B1244,23/03/2026,C099,Spiral notebook,stationery,65,1,UPI
+B1245,27/03/2026,C057,Printing service,services,2,101,UPI
+B1246,2026-03-01,C029,Masala chai 250g,Food,145,10,UPI
+B1246,2026-03-01,C029,Printing service,services,2,247,UPI
+B1246,2026-03-01,C029,USB-C cable,electronics,249,2,UPI
+B1247,2026-03-21,C085,Mustard oil 1L,food,Rs.189,3,UPI
+B1247,2026-03-21,C085,Basmati rice 5kg,food,620,2,card
+B1247,2026-03-21,C085,Lamination,services,30,12,CARD
+B1248,2026-03-16,C105,Gel pen box,stationery,120,1,cash
+B1248,2026-03-16,C105,Lamination,services,30,5,CASH
+B1248,2026-03-16,C105,Gel pen box,stationery,120,3,UPI
+B1249,2026-03-21,C135,USB-C cable,electronics,249,2,cash
+B1249,2026-03-21,C135,Power bank 10000mAh,electronics,"1,199",3,UPI
+B1249,2026-03-21,C135,A4 paper ream,stationery,310,5,card
+B1250,2026-03-24,C036,Masala chai 250g,food,145,5,card
+B1250,24/03/2026,C036,Masala chai 250g,food,145,1,CASH
+B1250,24/03/2026,C036,Power bank 10000mAh,electronics,"1,199",1,CASH
+B1251,2026-03-12,C136,Power bank 10000mAh,electronics,"1,199",2,CASH
+B1251,2026-03-12,C136,Mustard oil 1L,food,189,1,upi
+B1252,2026-03-26,C008,USB-C cable,electronics,Rs.249,1,upi
+B1253,2026-03-17,C034,Basmati rice 5kg,food,620,2,UPI
+B1254,2026-03-16,C120,A4 paper ream,stationery,310,2,CARD
+B1255,2026-03-09,C061,Masala chai 250g,food,145,3,CASH
+B1256,2026-03-13,C060,Lamination,services,30,5,upi
+B1257,2026-03-19,C093,Power bank 10000mAh,electronics,"1,199",10,cash
+B1257,2026-03-19,C093,Gel pen box,stationery,120,5,UPI
+B1258,14/03/2026,C116,Mustard oil 1L,food,189,5,CARD
+B1259,2026-03-22,C103,Basmati rice 5kg,food,620,1,upi
+B1259,22/03/2026,C103,Lamination,services,30,2,UPI
+B1260,15/03/2026,C058,USB-C cable,electronics,249,2,UPI
+B1261,03/03/2026,C066,Power bank 10000mAh,electronics,"1,199",1,cash
+B1261,2026-03-03,C066,Mustard oil 1L,food,Rs.189,2,UPI
+B1262,2026-03-08,C099,Lamination,services,30,20,CARD
+B1262,2026-03-08,C099,Lamination,services,30,2,UPI
+B1263,2026-03-14,C115,Spiral notebook,stationery,65,3,UPI
+B1263,2026-03-14,C115,Mustard oil 1L,food,189,5,UPI
+B1263,14/03/2026,C115,Gel pen box,stationery,120,3,CARD
+B1264,2026-03-23,C005,USB-C cable,electronics,249,1,UPI
+B1264,23/03/2026,C005,Basmati rice 5kg,Food,620,2,UPI
+B1264,2026-03-23,C005,Masala chai 250g,food,145,1,CASH
+B1265,31/03/2026,C112,Spiral notebook,stationery,65,1,CARD
+B1265,31/03/2026,C112,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1265,2026-03-31,C112,Masala chai 250g,food,145,3,UPI
+B1266,29/03/2026,C096,Mustard oil 1L,food,189,1,CASH
+B1267,03/03/2026,C077,USB-C cable,electronics,249,1,UPI
+B1268,2026-03-21,C070,Basmati rice 5kg,food,620,1,UPI
+B1269,2026-03-31,C122,Gel pen box,stationery,120,1,UPI
+B1269,2026-03-31,C122,A4 paper ream,stationery,310,2,CARD
+B1270,2026-03-03,C107,Lamination,services,30,2,UPI
+B1271,2026-03-10,C116,Masala chai 250g,food,145,1,UPI
+B1272,21/03/2026,C126,Lamination,Services,30,2,upi
+B1273,2026-03-16,C058,Basmati rice 5kg,food,620,1,UPI
+B1273,2026-03-16,C058,Mustard oil 1L,food,189,1,CASH
+B1274,2026-03-06,C040,A4 paper ream,stationery,310,5,CARD
+B1275,2026-03-05,C027,LED bulb 9W,electronics,99,1,CASH
+B1276,04/03/2026,C041,Mustard oil 1L,food,189,1,UPI
+B1276,2026-03-04,C041,LED bulb 9W,electronics,99,2,upi
+B1276,2026-03-04,C041,Spiral notebook,Stationery,65,1,cash
+B1277,2026-03-06,C103,LED bulb 9W,electronics,99,2,UPI
+B1277,2026-03-06,C103,USB-C cable,electronics,249,2,UPI
+B1278,2026-03-15,C023,Masala chai 250g,food,145,2,UPI
+B1279,2026-03-21,C089,Spiral notebook,stationery,65,1,UPI
+B1279,2026-03-21,C089,Power bank 10000mAh,electronics,"1,199",3,UPI
+B1280,2026-03-19,C077,LED bulb 9W,electronics,99,1,UPI
+B1280,19/03/2026,C077,A4 paper ream,stationery,Rs.310,1,UPI
+B1281,28/03/2026,C041,Mustard oil 1L,food,189,1,UPI
+B1281,2026-03-28,C041,Mustard oil 1L,food,189,5,upi
+B1282,2026-03-05,C113,Lamination,services,30,1,UPI
+B1283,2026-03-18,C052,A4 paper ream,stationery,310,5,UPI
+B1284,30/03/2026,C117,USB-C cable,electronics,249,1,CASH
+B1284,2026-03-30,C117,Masala chai 250g,food,145,20,UPI
+B1285,31/03/2026,C066,LED bulb 9W,electronics,99,1,CASH
+B1285,2026-03-31,C066,Mustard oil 1L,food,189,2,UPI
+B1286,2026-03-27,C083,Printing service,services,Rs.2,143,CARD
+B1286,2026-03-27,C083,Power bank 10000mAh,electronics,"1,199",5,UPI
+B1287,02/03/2026,C036,A4 paper ream,stationery,310,2,CASH
+B1287,02/03/2026,C036,Lamination,services,30,1,UPI
+B1288,30/03/2026,C100,Spiral notebook,stationery,65,1,upi
+B1288,2026-03-30,C100,A4 paper ream,stationery,310,1,UPI
+B1289,17/03/2026,C081,Masala chai 250g,food,145,1,UPI
+B1289,17/03/2026,C081,Gel pen box,Stationery,120,2,UPI
+B1289,2026-03-17,C081,Mustard oil 1L,food,189,1,UPI
+B1290,14/03/2026,C096,Basmati rice 5kg,food,620,1,UPI
+B1290,2026-03-14,C096,LED bulb 9W,electronics,Rs.99,2,cash
+B1291,2026-03-10,C026,Basmati rice 5kg,food,620,2,CASH
+B1292,2026-03-31,C034,Basmati rice 5kg,food,620,2,upi
+B1292,2026-03-31,C034,Gel pen box,stationery,120,1,upi
+B1293,2026-03-21,C119,Mustard oil 1L,food,189,2,UPI
+B1294,26/03/2026,C037,Basmati rice 5kg,food,620,15,CASH
+B1295,2026-03-04,C005,Lamination,services,30,2,CASH
+B1295,2026-03-04,C005,Spiral notebook,stationery,65,1,UPI
+B1296,2026-03-12,C090,Spiral notebook,stationery,65,1,UPI
+B1297,2026-03-05,C043,Mustard oil 1L,food,189,1,CARD
+B1298,20/03/2026,C059,Masala chai 250g,food,145,1,CASH
+B1299,2026-03-22,C029,Lamination,Services,30,1,UPI
+B1299,22/03/2026,C029,Power bank 10000mAh,electronics,"1,199",20,CARD
+B1300,2026-03-10,C016,Power bank 10000mAh,Electronics,"1,199",5,UPI
+B1301,2026-03-29,C058,Spiral notebook,stationery,65,2,CARD
+B1302,2026-03-30,C057,A4 paper ream,stationery,310,1,CARD
+B1303,2026-03-03,C056,Basmati rice 5kg,food,620,3,UPI
+B1304,30/03/2026,C065,LED bulb 9W,electronics,99,3,CASH
+B1304,2026-03-30,C065,LED bulb 9W,electronics,99,15,UPI
+B1305,2026-03-31,C051,Power bank 10000mAh,electronics,"1,199",15,UPI
+B1306,2026-03-03,C092,A4 paper ream,stationery,310,1,CASH
+B1306,03/03/2026,C092,Masala chai 250g,food,145,2,UPI
+B1306,03/03/2026,C092,Printing service,services,2,295,UPI
+B1307,2026-03-13,C114,Gel pen box,stationery,Rs.120,1,CASH
+B1308,23/03/2026,C001,LED bulb 9W,electronics,99,1,UPI
+B1308,23/03/2026,C001,Basmati rice 5kg,food,620,2,CARD
+B1309,2026-03-08,C101,LED bulb 9W,electronics,99,1,UPI
+B1310,2026-03-24,C025,Printing service,services,2,175,UPI
+B1310,24/03/2026,C025,Basmati rice 5kg,food,620,2,UPI
+B1311,2026-03-20,C090,Lamination,services,30,1,CASH
+B1312,2026-03-14,C073,Masala chai 250g,food,145,3,UPI
+B1312,2026-03-14,C073,Printing service,services,2,30,card
+B1313,2026-03-24,C010,Masala chai 250g,food,145,1,UPI
+B1314,2026-03-13,C127,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1315,12/03/2026,C128,Basmati rice 5kg,food,620,1,UPI
+B1315,12/03/2026,C128,Mustard oil 1L,food,189,3,UPI
+B1316,15/03/2026,C001,Masala chai 250g,food,145,3,CARD
+B1316,2026-03-15,C001,A4 paper ream,stationery,310,1,CASH
+B1317,2026-03-10,C115,Basmati rice 5kg,food,620,2,CARD
+B1317,2026-03-10,C115,Lamination,services,30,2,CASH
+B1318,17/03/2026,C005,LED bulb 9W,electronics,99,2,UPI
+B1319,30/03/2026,C133,Power bank 10000mAh,electronics,"1,199",3,UPI
+B1320,25/03/2026,C012,Basmati rice 5kg,food,620,1,CARD
+B1320,2026-03-25,C012,Basmati rice 5kg,food,620,1,UPI
+B1321,2026-03-17,C040,LED bulb 9W,electronics,99,1,UPI
+B1322,2026-03-24,C023,Mustard oil 1L,food,189,5,UPI
+B1322,2026-03-24,C023,Gel pen box,stationery,120,15,UPI
+B1322,24/03/2026,C023,Printing service,services,2,252,CASH
+B1323,2026-03-24,C102,Basmati rice 5kg,food,620,2,UPI
+B1324,2026-03-27,C105,Lamination,services,30,1,UPI
+B1325,05/03/2026,C092,Spiral notebook,stationery,65,5,UPI
+B1326,2026-03-28,C113,Gel pen box,stationery,120,3,UPI
+B1326,28/03/2026,C113,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1326,2026-03-28,C113,Basmati rice 5kg,food,620,1,UPI
+B1327,08/03/2026,C049,USB-C cable,electronics,249,15,upi
+B1327,08/03/2026,C049,Lamination,services,30,5,UPI
+B1328,15/03/2026,C006,Spiral notebook,stationery,65,2,UPI
+B1329,28/03/2026,C095,Lamination,services,30,3,CARD
+B1330,19/03/2026,C049,Mustard oil 1L,food,189,1,upi
+B1330,2026-03-19,C049,Printing service,services,2,95,card
+B1331,2026-03-09,C059,A4 paper ream,stationery,310,3,UPI
+B1331,09/03/2026,C059,Mustard oil 1L,food,189,5,UPI
+B1332,2026-03-12,C101,A4 paper ream,stationery,310,1,UPI
+B1332,2026-03-12,C101,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1333,2026-03-19,C068,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1333,2026-03-19,C068,Masala chai 250g,food,145,1,UPI
+B1334,2026-03-26,C086,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1334,26/03/2026,C086,Basmati rice 5kg,food,620,3,CARD
+B1335,25/03/2026,C033,Basmati rice 5kg,food,620,1,CASH
+B1336,2026-03-14,C004,A4 paper ream,stationery,Rs.310,3,UPI
+B1336,14/03/2026,C004,Spiral notebook,stationery,65,2,UPI
+B1336,2026-03-14,C004,Lamination,services,30,5,cash
+B1337,2026-03-07,C082,Lamination,services,30,2,CASH
+B1337,07/03/2026,C082,LED bulb 9W,electronics,99,20,UPI
+B1338,2026-03-02,C127,Basmati rice 5kg,food,620,1,upi
+B1338,2026-03-02,C127,Gel pen box,stationery,120,1,CASH
+B1339,2026-03-23,C047,A4 paper ream,stationery,310,1,UPI
+B1339,23/03/2026,C047,Mustard oil 1L,food,189,2,CASH
+B1339,2026-03-23,C047,USB-C cable,electronics,249,1,UPI
+B1340,2026-03-02,C115,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1340,02/03/2026,C115,A4 paper ream,stationery,310,1,UPI
+B1340,2026-03-02,C115,Gel pen box,stationery,120,1,UPI
+B1341,2026-03-13,C012,Printing service,services,2,140,CASH
+B1341,13/03/2026,C012,LED bulb 9W,electronics,99,15,UPI
+B1342,2026-03-31,C097,USB-C cable,electronics,249,2,UPI
+B1342,31/03/2026,C097,Mustard oil 1L,food,189,2,UPI
+B1343,2026-03-26,C032,A4 paper ream,stationery,310,2,UPI
+B1344,2026-03-21,C074,A4 paper ream,stationery,310,5,UPI
+B1345,2026-03-18,C068,Gel pen box,stationery,120,1,UPI
+B1346,2026-03-04,C066,A4 paper ream,stationery,310,12,UPI
+B1346,04/03/2026,C066,Gel pen box,stationery,120,2,UPI
+B1346,2026-03-04,C066,Mustard oil 1L,food,189,3,UPI
+B1347,2026-03-29,C012,USB-C cable,electronics,249,3,UPI
+B1347,2026-03-29,C012,Spiral notebook,stationery,65,5,CARD
+B1348,2026-03-28,C120,Power bank 10000mAh,electronics,"1,199",1,CARD
+B1348,2026-03-28,C120,Mustard oil 1L,food,189,1,UPI
+B1349,06/03/2026,C111,Mustard oil 1L,food,189,3,UPI
+B1350,02/03/2026,C112,Spiral notebook,stationery,65,3,UPI
+B1350,02/03/2026,C112,A4 paper ream,stationery,310,1,UPI
+B1351,17/03/2026,C054,A4 paper ream,stationery,310,1,UPI
+B1351,2026-03-17,C054,Basmati rice 5kg,food,620,1,UPI
+B1352,2026-03-13,C008,A4 paper ream,stationery,310,1,UPI
+B1352,13/03/2026,C008,LED bulb 9W,electronics,99,2,UPI
+B1352,2026-03-13,C008,Spiral notebook,stationery,65,2,UPI
+B1353,2026-03-19,C140,Printing service,services,2,56,cash
+B1353,2026-03-19,C140,Power bank 10000mAh,electronics,"1,199",5,UPI
+B1354,2026-03-04,C130,Mustard oil 1L,food,189,1,CASH
+B1355,11/03/2026,C127,Lamination,services,30,1,UPI
+B1355,11/03/2026,C127,Masala chai 250g,food,145,2,UPI
+B1356,2026-03-12,C121,Gel pen box,stationery,120,2,CARD
+B1357,2026-03-27,C138,Spiral notebook,stationery,65,2,UPI
+B1357,2026-03-27,C138,Spiral notebook,Stationery,65,1,CARD
+B1357,2026-03-27,C138,Masala chai 250g,food,Rs.145,3,CARD
+B1358,04/03/2026,C126,A4 paper ream,stationery,310,3,CARD
+B1359,2026-03-27,C014,Power bank 10000mAh,Electronics,"1,199",5,UPI
+B1359,27/03/2026,C014,Power bank 10000mAh,electronics,"Rs.1,199",2,CARD
+B1360,2026-03-25,C090,Spiral notebook,stationery,Rs.65,5,CASH
+B1361,2026-03-18,C026,USB-C cable,electronics,249,5,CARD
+B1361,18/03/2026,C026,Basmati rice 5kg,food,620,5,CASH
+B1362,2026-03-06,C074,LED bulb 9W,electronics,99,2,UPI
+B1362,06/03/2026,C074,Spiral notebook,stationery,65,1,UPI
+B1363,07/03/2026,C013,LED bulb 9W,electronics,99,2,CARD
+B1363,2026-03-07,C013,Printing service,services,2,256,CASH
+B1364,2026-03-14,C039,Gel pen box,stationery,120,2,UPI
+B1365,2026-03-13,C079,Lamination,services,30,3,UPI
+B1366,2026-03-10,C099,Mustard oil 1L,food,189,1,upi
+B1367,20/03/2026,C129,Basmati rice 5kg,food,620,20,CASH
+B1368,2026-03-21,C116,USB-C cable,electronics,249,1,UPI
+B1368,2026-03-21,C116,Basmati rice 5kg,food,620,10,UPI
+B1369,2026-03-15,C131,Basmati rice 5kg,food,620,1,UPI
+B1369,2026-03-15,C131,LED bulb 9W,electronics,99,2,UPI
+B1369,15/03/2026,C131,Basmati rice 5kg,food,620,3,UPI
+B1370,2026-03-28,C064,Power bank 10000mAh,electronics,"1,199",1,CASH
+B1370,2026-03-28,C064,Printing service,services,Rs.2,54,CARD
+B1371,01/03/2026,C019,Spiral notebook,stationery,65,3,UPI
+B1371,2026-03-01,C019,LED bulb 9W,electronics,99,1,UPI
+B1372,09/03/2026,C013,A4 paper ream,stationery,310,5,CASH
+B1372,2026-03-09,C013,Lamination,services,30,1,UPI
+B1373,07/03/2026,C027,Masala chai 250g,food,145,1,UPI
+B1373,2026-03-07,C027,Masala chai 250g,food,145,1,UPI
+B1373,2026-03-07,C027,Printing service,services,Rs.2,20,CARD
+B1374,2026-03-29,C086,Lamination,Services,30,5,UPI
+B1375,05/03/2026,C094,Gel pen box,stationery,120,3,UPI
+B1376,2026-03-01,C034,Masala chai 250g,food,145,2,UPI
+B1377,2026-03-11,C064,Mustard oil 1L,food,189,1,upi
+B1378,2026-03-06,C099,Gel pen box,stationery,120,1,UPI
+B1378,2026-03-06,C099,A4 paper ream,stationery,310,1,UPI
+B1379,2026-03-11,C113,Lamination,services,30,1,UPI
+B1379,11/03/2026,C113,Lamination,services,30,2,UPI
+B1380,2026-03-12,C094,Printing service,services,2,161,UPI
+B1380,2026-03-12,C094,LED bulb 9W,electronics,99,5,UPI
+B1381,18/03/2026,C073,Printing service,services,2,120,UPI
+B1381,2026-03-18,C073,Mustard oil 1L,food,189,2,cash
+B1382,2026-03-20,C059,A4 paper ream,stationery,310,5,UPI
+B1383,2026-03-19,C058,A4 paper ream,stationery,310,3,CARD
+B1384,2026-03-17,C005,Spiral notebook,stationery,65,5,UPI
+B1384,2026-03-17,C005,Lamination,services,30,1,CARD
+B1385,06/03/2026,C090,Power bank 10000mAh,electronics,"1,199",5,UPI
+B1385,06/03/2026,C090,Printing service,services,2,195,upi
+B1386,2026-03-18,C140,Basmati rice 5kg,food,620,1,UPI
+B1387,2026-03-11,C107,USB-C cable,electronics,249,12,UPI
+B1387,2026-03-11,C107,Mustard oil 1L,food,189,1,CARD
+B1387,2026-03-11,C107,USB-C cable,electronics,249,3,UPI
+B1388,2026-03-08,C082,Gel pen box,stationery,120,3,UPI
+B1388,08/03/2026,C082,Mustard oil 1L,food,189,2,CASH
+B1389,2026-03-28,C043,Spiral notebook,stationery,65,1,UPI
+B1389,28/03/2026,C043,Printing service,services,2,198,CARD
+B1390,08/03/2026,C021,Printing service,services,2,58,UPI
+B1391,2026-03-20,C070,USB-C cable,electronics,249,1,UPI
+B1391,20/03/2026,C070,Basmati rice 5kg,food,620,2,UPI
+B1391,2026-03-20,C070,Spiral notebook,stationery,65,1,UPI
+B1392,29/03/2026,C001,Basmati rice 5kg,food,620,2,UPI
+B1393,2026-03-23,C097,Gel pen box,stationery,120,5,UPI
+B1393,23/03/2026,C097,Printing service,services,2,36,UPI
+B1394,2026-03-04,C119,Gel pen box,stationery,120,1,UPI
+B1395,2026-03-22,C101,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1395,2026-03-22,C101,Mustard oil 1L,food,189,2,upi
+B1396,25/03/2026,C079,Spiral notebook,stationery,65,1,UPI
+B1396,2026-03-25,C079,Basmati rice 5kg,food,620,5,UPI
+B1397,2026-03-05,C054,Gel pen box,Stationery,120,1,UPI
+B1397,2026-03-05,C054,Spiral notebook,stationery,65,2,CARD
+B1398,25/03/2026,C134,Lamination,services,30,2,CASH
+B1398,2026-03-25,C134,A4 paper ream,stationery,310,3,UPI
+B1399,2026-03-19,C018,USB-C cable,electronics,249,3,UPI
+B1400,01/03/2026,C056,Gel pen box,stationery,120,2,upi
+B1401,2026-03-11,C076,Gel pen box,stationery,120,2,UPI
+B1401,11/03/2026,C076,USB-C cable,electronics,249,1,CARD
+B1401,2026-03-11,C076,USB-C cable,electronics,249,2,UPI
+B1402,19/03/2026,C066,Spiral notebook,stationery,65,2,CASH
+B1402,19/03/2026,C066,Basmati rice 5kg,food,620,1,UPI
+B1403,2026-03-09,C078,Power bank 10000mAh,electronics,"1,199",2,UPI
+B1404,2026-03-29,C132,Spiral notebook,stationery,65,12,CARD
+B1404,29/03/2026,C132,Power bank 10000mAh,electronics,"1,199",1,UPI
+B1405,2026-03-06,C121,Lamination,services,30,1,UPI
+B1406,2026-03-13,C131,Masala chai 250g,food,Rs.145,1,UPI
+B1407,17/03/2026,C045,A4 paper ream,stationery,310,2,CASH
+B1407,17/03/2026,C045,LED bulb 9W,electronics,99,1,cash
+B1408,2026-03-03,C099,A4 paper ream,stationery,310,2,UPI
+B1409,2026-03-14,C037,Printing service,services,2,166,UPI
+B1410,24/03/2026,C051,Printing service,services,2,78,CARD
+B1411,21/03/2026,C031,Mustard oil 1L,food,Rs.189,3,UPI
+B1411,2026-03-21,C031,Mustard oil 1L,food,189,5,CASH
+B1412,2026-03-05,C139,Printing service,services,2,17,CASH
+B1413,29/03/2026,C094,A4 paper ream,stationery,310,3,UPI
+B1414,2026-03-03,C132,Basmati rice 5kg,food,620,20,CASH
+B1415,2026-03-07,C021,Basmati rice 5kg,food,620,2,upi
+B1416,2026-03-27,C048,LED bulb 9W,electronics,99,2,UPI
+B1416,27/03/2026,C048,Power bank 10000mAh,electronics,"Rs.1,199",2,upi
+B1416,2026-03-27,C048,USB-C cable,electronics,249,1,CASH
+B1417,27/03/2026,C099,USB-C cable,electronics,249,3,CASH
+B1417,27/03/2026,C099,Gel pen box,stationery,120,1,UPI
+B1418,2026-03-24,C065,Lamination,services,30,2,CASH
+B1418,24/03/2026,C065,Printing service,services,2,118,UPI
+B1419,2026-03-17,C022,USB-C cable,electronics,249,10,UPI
+B1419,2026-03-17,C022,Mustard oil 1L,food,189,20,UPI
+B1419,2026-03-17,C022,Mustard oil 1L,food,189,2,CARD
+B1420,2026-03-03,C050,LED bulb 9W,electronics,99,1,CARD
+B1420,03/03/2026,C050,Spiral notebook,stationery,65,3,CASH

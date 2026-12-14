@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Tanushree Das,1,Manager,2022-07-05
+2,Soumik Bose,1,Senior associate,2024-12-24
+3,Arjun Banerjee,1,Associate,2020-02-09
+4,Rohan Ali,1,Associate,2023-01-15
+5,Rohan Saha,1,Associate,2022-06-03
+6,Puja Ali,2,Manager,2022-05-08
+7,Faisal Halder,2,Senior associate,2021-10-17
+8,Shreya Ghosh,2,Associate,2022-05-16
+9,Ankita Biswas,2,Associate,2022-11-11
+10,Trisha Das,2,Associate,2023-01-01
+11,Moumita Halder,3,Manager,2024-03-15
+12,Shreya Paul,3,Senior associate,2024-12-12
+13,Ankita Ali,3,Associate,2021-07-03
+14,Rimjhim Roy,3,Associate,2022-04-15
+15,Ankita Banerjee,3,Associate,2021-04-17
+16,Rimjhim Ali,4,Manager,2022-06-15
+17,Rimjhim Halder,4,Senior associate,2023-07-14
+18,Kunal Chakraborty,4,Associate,2020-11-24
+19,Abhishek Khan,4,Associate,2024-08-02
+20,Ananya Saha,4,Associate,2024-11-01
+21,Ishita Dutta,5,Manager,2020-09-02
+22,Sourav Saha,5,Senior associate,2021-04-26
+23,Sneha Dutta,5,Associate,2022-05-07
+24,Rohan Khan,5,Associate,2024-08-06
+25,Arjun Ghosh,5,Associate,2022-05-08
+26,Sneha Khan,6,Manager,2021-08-17
+27,Rimjhim Khan,6,Senior associate,2022-08-18
+28,Ankita Banerjee,6,Associate,2020-10-27
+29,Rahul Khan,6,Associate,2021-05-27
+30,Aritra Majumdar,6,Associate,2020-07-03
+31,Arnab Sen,7,Manager,2023-06-02
+32,Puja Mondal,7,Senior associate,2022-08-06
+33,Tanushree Halder,7,Associate,2022-11-05
+34,Trisha Sen,7,Associate,2023-02-21
+35,Subhajit Sharma,7,Associate,2021-03-03
+36,Ishita Khan,8,Manager,2023-03-15
+37,Subhajit Kar,8,Senior associate,2023-01-18
+38,Kunal Dutta,8,Associate,2022-10-25
+39,Sayan Sen,8,Associate,2021-04-11
+40,Trisha Nandi,8,Associate,2024-10-23

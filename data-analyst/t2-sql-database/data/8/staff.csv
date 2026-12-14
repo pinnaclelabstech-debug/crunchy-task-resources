@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Subhajit Majumdar,1,Manager,2021-09-09
+2,Kunal Roy,1,Senior associate,2023-02-07
+3,Rohan Banerjee,1,Associate,2024-12-20
+4,Ananya Halder,1,Associate,2023-02-12
+5,Ishita Mukherjee,1,Associate,2021-02-18
+6,Aritra Dutta,2,Manager,2024-04-20
+7,Arnab Majumdar,2,Senior associate,2020-02-09
+8,Ishita Das,2,Associate,2021-03-25
+9,Sourav Ghosh,2,Associate,2024-06-26
+10,Ayesha Gupta,2,Associate,2023-02-07
+11,Moumita Pal,3,Manager,2020-10-09
+12,Soumik Kar,3,Senior associate,2024-11-10
+13,Tanushree Kar,3,Associate,2023-02-19
+14,Abhishek Gupta,3,Associate,2024-04-27
+15,Amit Gupta,3,Associate,2023-08-19
+16,Abhishek Halder,4,Manager,2021-04-17
+17,Rimjhim Halder,4,Senior associate,2020-09-16
+18,Rimjhim Gupta,4,Associate,2023-12-23
+19,Ayesha Chatterjee,4,Associate,2022-08-10
+20,Arnab Ghosh,4,Associate,2024-08-13
+21,Rohan Dutta,5,Manager,2024-07-07
+22,Rohan Ghosh,5,Senior associate,2023-10-06
+23,Rohan Ghosh,5,Associate,2023-04-14
+24,Soumik Bose,5,Associate,2020-12-01
+25,Sohini Das,5,Associate,2024-10-24
+26,Aritra Saha,6,Manager,2022-05-09
+27,Arjun Kar,6,Senior associate,2024-09-23
+28,Kunal Mukherjee,6,Associate,2020-09-12
+29,Nandini Kar,6,Associate,2020-09-26
+30,Megha Das,6,Associate,2024-08-10
+31,Subhajit Nandi,7,Manager,2020-09-06
+32,Abhishek Kar,7,Senior associate,2020-12-01
+33,Ishita Roy,7,Associate,2021-10-02
+34,Subhajit Ali,7,Associate,2020-03-18
+35,Megha Khan,7,Associate,2021-02-28
+36,Faisal Das,8,Manager,2021-11-18
+37,Tanushree Nandi,8,Senior associate,2020-07-17
+38,Ankita Sen,8,Associate,2020-02-25
+39,Payel Majumdar,8,Associate,2020-01-12
+40,Vikram Nandi,8,Associate,2022-02-28

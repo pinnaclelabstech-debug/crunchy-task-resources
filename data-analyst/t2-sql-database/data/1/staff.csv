@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Debolina Pal,1,Manager,2023-09-14
+2,Tanushree Roy,1,Senior associate,2024-06-18
+3,Megha Banerjee,1,Associate,2020-03-16
+4,Tanushree Sen,1,Associate,2022-07-25
+5,Sourav Majumdar,1,Associate,2023-06-23
+6,Rahul Das,2,Manager,2023-04-01
+7,Aritra Pal,2,Senior associate,2024-01-16
+8,Imran Mondal,2,Associate,2021-01-06
+9,Megha Halder,2,Associate,2024-08-28
+10,Ishita Chatterjee,2,Associate,2022-02-26
+11,Rajdeep Khan,3,Manager,2020-06-16
+12,Sourav Paul,3,Senior associate,2024-06-11
+13,Riya Halder,3,Associate,2020-08-21
+14,Sneha Das,3,Associate,2020-10-27
+15,Sohini Khan,3,Associate,2021-12-22
+16,Soumik Paul,4,Manager,2024-03-27
+17,Payel Paul,4,Senior associate,2022-12-26
+18,Priyanka Das,4,Associate,2024-07-25
+19,Arnab Khan,4,Associate,2023-03-19
+20,Moumita Dutta,4,Associate,2023-01-07
+21,Amit Sarkar,5,Manager,2022-10-11
+22,Faisal Chatterjee,5,Senior associate,2024-01-28
+23,Rimjhim Bose,5,Associate,2023-11-18
+24,Rahul Mukherjee,5,Associate,2024-12-22
+25,Trisha Pal,5,Associate,2023-05-24
+26,Ankita Dutta,6,Manager,2021-06-22
+27,Arnab Pal,6,Senior associate,2020-06-20
+28,Ayesha Ghosh,6,Associate,2024-11-18
+29,Kunal Das,6,Associate,2021-11-18
+30,Ananya Sarkar,6,Associate,2021-01-04
+31,Rajdeep Paul,7,Manager,2024-09-28
+32,Imran Gupta,7,Senior associate,2020-12-04
+33,Sourav Biswas,7,Associate,2021-03-15
+34,Sneha Saha,7,Associate,2020-06-21
+35,Priyanka Bose,7,Associate,2023-02-26
+36,Sohini Saha,8,Manager,2024-08-26
+37,Rahul Halder,8,Senior associate,2021-05-21
+38,Riya Kar,8,Associate,2023-10-28
+39,Puja Ghosh,8,Associate,2024-06-24
+40,Imran Sen,8,Associate,2022-08-04

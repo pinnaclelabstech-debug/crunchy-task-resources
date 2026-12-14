@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Abhishek Halder,1,Manager,2020-02-03
+2,Tanushree Roy,1,Senior associate,2022-05-22
+3,Amit Banerjee,1,Associate,2020-01-14
+4,Sohini Khan,1,Associate,2020-10-27
+5,Sayan Majumdar,1,Associate,2022-01-06
+6,Megha Das,2,Manager,2024-10-20
+7,Aritra Das,2,Senior associate,2021-11-22
+8,Arjun Banerjee,2,Associate,2022-05-26
+9,Riya Saha,2,Associate,2022-09-28
+10,Trisha Ghosh,2,Associate,2022-07-26
+11,Ayesha Gupta,3,Manager,2023-11-14
+12,Rohan Nandi,3,Senior associate,2020-03-27
+13,Vikram Das,3,Associate,2022-03-24
+14,Sneha Banerjee,3,Associate,2024-10-16
+15,Arnab Majumdar,3,Associate,2021-10-22
+16,Rimjhim Chatterjee,4,Manager,2023-07-15
+17,Sayan Sen,4,Senior associate,2024-07-10
+18,Ishita Ghosh,4,Associate,2023-03-02
+19,Sohini Pal,4,Associate,2024-09-19
+20,Rahul Majumdar,4,Associate,2022-08-02
+21,Debolina Saha,5,Manager,2021-04-23
+22,Moumita Dutta,5,Senior associate,2023-03-23
+23,Moumita Ghosh,5,Associate,2022-04-13
+24,Riya Khan,5,Associate,2024-10-05
+25,Ankita Sarkar,5,Associate,2021-07-24
+26,Ananya Mukherjee,6,Manager,2024-06-18
+27,Nandini Kar,6,Senior associate,2022-03-22
+28,Ananya Biswas,6,Associate,2023-02-03
+29,Sourav Khan,6,Associate,2022-08-17
+30,Amit Gupta,6,Associate,2022-06-15
+31,Kaushik Chakraborty,7,Manager,2024-07-07
+32,Saptarshi Kar,7,Senior associate,2023-02-15
+33,Shreya Chatterjee,7,Associate,2021-11-16
+34,Megha Das,7,Associate,2021-11-08
+35,Rajdeep Banerjee,7,Associate,2023-11-07
+36,Sohini Nandi,8,Manager,2020-12-02
+37,Sayan Sen,8,Senior associate,2022-11-22
+38,Saptarshi Sen,8,Associate,2024-05-02
+39,Tanushree Khan,8,Associate,2024-03-03
+40,Aritra Paul,8,Associate,2023-07-08

@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Class 9 Maths (monthly),Monthly fee,1600
+2,Class 10 Maths (monthly),Monthly fee,1800
+3,Class 10 Science (monthly),Monthly fee,1800
+4,Class 11 Physics (monthly),Monthly fee,2400
+5,Class 12 Physics (monthly),Monthly fee,2600
+6,Class 12 Accounts (monthly),Monthly fee,2200
+7,Admission fee,One-time,1500
+8,Mock test series,Tests,900
+9,Crash course (board exams),Courses,6000
+10,Spoken English batch,Courses,3000
+11,Study material set,Material,700
+12,Doubt-clearing session,Sessions,300

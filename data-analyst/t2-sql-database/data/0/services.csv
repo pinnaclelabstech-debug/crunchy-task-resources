@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Lunch thali,Meals,110
+2,Veg dinner,Meals,120
+3,Breakfast combo,Meals,60
+4,Monthly meal plan,Plans,3200
+5,Weekly meal plan,Plans,850
+6,Snack box,Snacks,70
+7,Tea and biscuits,Snacks,25
+8,Party order (20 plates),Catering,3600
+9,Office lunch (10 plates),Catering,1500
+10,Festival special,Meals,220
+11,Diet meal,Meals,150
+12,Packed lunch,Meals,100

@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Monthly plan,Membership,1500
+2,Quarterly plan,Membership,4000
+3,Annual plan,Membership,14000
+4,Personal training (10 sessions),Training,5000
+5,Yoga batch (monthly),Classes,1200
+6,Zumba batch (monthly),Classes,1100
+7,Diet consultation,Consultation,800
+8,Body composition test,Assessment,300
+9,Day pass,Passes,200
+10,Locker (monthly),Add-ons,250
+11,Protein shake,Add-ons,120
+12,Couple plan (monthly),Membership,2600

@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Scooter hourly,Hourly,60
+2,Bike hourly,Hourly,80
+3,E-scooter hourly,Hourly,50
+4,Scooter daily,Daily,450
+5,Bike daily,Daily,650
+6,Scooter weekly,Weekly,2400
+7,Bike weekly,Weekly,3500
+8,Helmet rental,Add-ons,30
+9,Doorstep delivery,Add-ons,150
+10,Damage waiver,Insurance,120
+11,Long trip pack (3 days),Packs,1800
+12,Airport drop,Packs,500

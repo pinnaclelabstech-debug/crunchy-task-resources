@@ -1,0 +1,7 @@
+# Run this on the Docker VM inside your Task 1 host-only lab network. Never on your own laptop's network.
+services:
+  ledgerlite:
+    build: .
+    ports:
+      - "5000:5000"
+    restart: "no"

@@ -1,0 +1,41 @@
+staff_id,full_name,branch_id,role,joined_on
+1,Nandini Bose,1,Manager,2020-01-12
+2,Trisha Roy,1,Senior associate,2024-03-05
+3,Kunal Kar,1,Associate,2023-08-02
+4,Ankita Mukherjee,1,Associate,2024-03-22
+5,Tanushree Paul,1,Associate,2021-08-18
+6,Payel Banerjee,2,Manager,2020-12-15
+7,Amit Sharma,2,Senior associate,2021-05-13
+8,Aritra Nandi,2,Associate,2021-08-10
+9,Sayan Saha,2,Associate,2024-11-06
+10,Kaushik Chakraborty,2,Associate,2023-07-09
+11,Trisha Chatterjee,3,Manager,2021-03-22
+12,Faisal Roy,3,Senior associate,2021-12-02
+13,Priyanka Mukherjee,3,Associate,2023-03-14
+14,Rohan Ali,3,Associate,2021-07-24
+15,Riya Banerjee,3,Associate,2022-10-08
+16,Ishita Roy,4,Manager,2024-02-25
+17,Ananya Ghosh,4,Senior associate,2020-11-17
+18,Debolina Nandi,4,Associate,2023-11-08
+19,Tanushree Dutta,4,Associate,2020-05-06
+20,Faisal Mukherjee,4,Associate,2022-12-21
+21,Sohini Banerjee,5,Manager,2022-12-28
+22,Moumita Nandi,5,Senior associate,2020-06-19
+23,Shreya Kar,5,Associate,2021-06-03
+24,Soumik Halder,5,Associate,2024-05-27
+25,Ishita Saha,5,Associate,2024-12-13
+26,Faisal Khan,6,Manager,2023-03-10
+27,Imran Bose,6,Senior associate,2022-03-07
+28,Tanushree Sharma,6,Associate,2021-03-16
+29,Sohini Dutta,6,Associate,2021-10-06
+30,Rohan Khan,6,Associate,2020-10-26
+31,Debolina Ghosh,7,Manager,2022-01-03
+32,Shreya Ghosh,7,Senior associate,2021-08-05
+33,Payel Saha,7,Associate,2022-09-27
+34,Rahul Mukherjee,7,Associate,2023-12-04
+35,Arjun Das,7,Associate,2020-03-03
+36,Moumita Kar,8,Manager,2021-08-28
+37,Faisal Ghosh,8,Senior associate,2020-12-01
+38,Soumik Biswas,8,Associate,2021-03-27
+39,Sneha Majumdar,8,Associate,2023-08-18
+40,Megha Kar,8,Associate,2020-01-22

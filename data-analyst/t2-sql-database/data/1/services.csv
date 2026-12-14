@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Annual membership,Membership,1200
+2,Quarterly membership,Membership,400
+3,Reading room day pass,Passes,40
+4,Reading room monthly pass,Passes,600
+5,Exam prep kit rental,Rentals,300
+6,Book rental (2 weeks),Rentals,50
+7,Photocopy (100 pages),Services,150
+8,Inter-branch book request,Services,30
+9,Late fee settlement,Fees,100
+10,Lost book charge,Fees,450
+11,Storytelling workshop,Events,250
+12,Author talk ticket,Events,150

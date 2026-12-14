@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,product,category,unit_price,quantity,payment_mode
+A001,2026-03-01,C01,Masala chai 250g,food,145,2,UPI
+A001,2026-03-01,C01,Gel pen box,stationery,120,1,UPI
+A002,2026-03-02,C02,A4 paper ream,stationery,310,12,CARD
+A003,2026-03-05,C03,USB-C cable,electronics,249,3,CASH
+A004,2026-03-09,C01,Basmati rice 5kg,food,620,1,UPI
+A005,2026-03-15,C04,Printing service,services,2,150,CASH
+A006,2026-03-20,C02,Power bank 10000mAh,electronics,"1,199",1,UPI
+A007,2026-03-28,C05,LED bulb 9W,electronics,99,10,CARD
+A008,2026-03-31,C03,Mustard oil 1L,food,189,2,UPI
+A009,2026-03-31,C06,Spiral notebook,stationery,65,4,CASH
+A010,2026-04-01,C01,Masala chai 250g,food,145,1,UPI
+A011,2026-02-28,C07,Lamination,services,30,5,CASH

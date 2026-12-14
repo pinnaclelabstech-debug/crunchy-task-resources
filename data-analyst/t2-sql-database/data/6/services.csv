@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,B&W print (100 pages),Printing,200
+2,Colour print (20 pages),Printing,200
+3,Spiral binding,Binding,60
+4,Hard binding (thesis),Binding,450
+5,Lamination (A4),Finishing,20
+6,Visiting cards (100),Stationery,350
+7,Flex banner (6x3 ft),Large format,540
+8,Poster (A2),Large format,180
+9,Bulk B&W (1000 pages),Bulk,1400
+10,Scanning (50 pages),Services,100
+11,Photo print (10),Printing,120
+12,Wedding card design,Design,1500

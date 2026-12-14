@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,Phone screen replacement,Phone,2200
+2,Phone battery replacement,Phone,900
+3,Phone board repair,Phone,2800
+4,Laptop screen replacement,Laptop,5200
+5,Laptop battery replacement,Laptop,3200
+6,Laptop service and cleaning,Laptop,900
+7,TV panel repair,Appliance,4500
+8,Fridge gas refill,Appliance,2500
+9,Washing machine motor repair,Appliance,3000
+10,Diagnosis fee,Service,300
+11,Pickup and drop,Service,200
+12,Data recovery,Laptop,3500

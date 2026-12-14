@@ -1,0 +1,13 @@
+service_id,name,category,list_price
+1,CBC,Blood test,350
+2,Lipid profile,Blood test,700
+3,Thyroid profile,Blood test,550
+4,HbA1c,Blood test,500
+5,Vitamin D,Blood test,1200
+6,Liver function test,Blood test,650
+7,Chest X-ray,Imaging,600
+8,Ultrasound abdomen,Imaging,1500
+9,ECG,Cardiac,400
+10,Full body package,Package,3200
+11,Senior citizen package,Package,2800
+12,Home sample collection,Service,150
