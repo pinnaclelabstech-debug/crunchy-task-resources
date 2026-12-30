@@ -25,12 +25,12 @@ You are the tester. Your "client" is Crunchy Code, and this page is your authori
 - **Permitted techniques:** network and service enumeration, web application testing, password attacks **against this VM only**, exploitation, local privilege escalation.
 - **Not permitted:** anything that leaves the host-only network, denial of service, attacking your own host machine, and changing the VM's network settings to reach the internet.
 - **Timing window:** the dates you will test, written as a range.
-- **Escalation contact:** your mentor, through Discord or email. Use it if anything you find suggests the VM is not isolated.
+- **Escalation:** if anything suggests the VM is not isolated, shut it down first. Then reply to any Crunchy Code email and say what you saw.
 - **Cleanup:** what you will remove before you finish. Every file, user and shell you create goes in the activity log.
 
 ## Walkthroughs
 
-Public walkthroughs exist for every DC machine. Reading one before you have worked the machine yourself defeats the task, and your activity log will show it: timestamps, dead ends and the order you tried things in. If you are stuck for more than a day, ask your mentor for a nudge instead. A nudge in your log is honest. A walkthrough pasted into your report is not.
+Public walkthroughs exist for every DC machine. Reading one before you have worked the machine yourself defeats the task, and your activity log will show it: timestamps, dead ends and the order you tried things in. If you are stuck for more than a day, look up the one technique you are missing, not the machine, and log what you searched for. That is honest. A walkthrough pasted into your report is not.
 
 ## Hardware
 

@@ -44,6 +44,6 @@ Avoid Titanic (the original): its leaderboard is full of leaked perfect scores, 
 
 ### Rules for T4
 
-- Your account name goes in your README, so your reviewer can see the submission history.
+- Your account name goes in your README, so anybody can check the submission history.
 - Public notebooks: you may read them, and fork one only if you document every change you made on top. Copy-and-submit makes the task incomplete.
 - Log every submission **before** you see its leaderboard score: write down what you changed and what you expect to happen.

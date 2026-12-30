@@ -25,4 +25,4 @@ Pick one. Each paper has one clear central idea, and that idea can be reproduced
 - Write the one-page summary **before** you open the official code.
 - You may read the official implementation after your first attempt. Name what you changed because of it.
 - Two students in the same batch can pick the same paper, but not the same paper and the same dataset.
-- Want a paper that isn't here? Send the link and one paragraph on its central idea and compute needs to your mentor before you start. Approval takes up to 2 working days.
+- Want a paper that isn't here? Take it if you can say its central idea in one sentence and test it on a free Colab GPU. Put that sentence, and why you chose it over the list, at the top of your summary.

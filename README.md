@@ -16,18 +16,18 @@ Everything a task card calls "provided", "handed to you", "see the variant table
 | Python Backend | T2–T3 | Your domain | `00-start-here/VARIANTS.md` |
 | Data Analyst | T1, T3 | Your messy dataset | `data-analyst/t1-messy-data/` |
 | Data Analyst | T2 | The 6-table PostgreSQL database and the ten questions | `data-analyst/t2-sql-database/` |
-| Data Analyst | T5 | Booking your stakeholder session, slide rules | `data-analyst/t5-presentation/GUIDE.md` |
+| Data Analyst | T5 | Presenting to a stakeholder, slide rules | `data-analyst/t5-presentation/GUIDE.md` |
 | Data Scientist | T1 | Your dataset | `data-scientist/t1-datasets/` |
 | Data Scientist | T2 | The "95% accurate" model and its data | `data-scientist/t2-misleading-model/` |
 | Data Scientist | T3, T4 | Dataset and competition shortlists | `data-scientist/t3-t4-guide.md` |
 | Frontend | T1 | Your domain | `00-start-here/VARIANTS.md` |
 | Frontend | T2 | Your design (desktop + mobile), spec and copy | `frontend/t2-design/` |
 | Frontend | T3 | Public APIs with no key | `web-public-apis.md` |
-| Frontend | T4 | Peer review pairs and rules | `frontend/t4-peer-review.md` |
+| Frontend | T4 | Peer review: with a partner, or alone | `frontend/t4-peer-review.md` |
 | Full Stack Developer | T1 | The ES5 codebase, its four bugs and the Jest suite | `fullstack-developer/t1-legacy-es5/` |
 | Full Stack Developer | T2 | Your domain | `00-start-here/VARIANTS.md` |
 | Full Stack Developer | T3 | Public APIs | `web-public-apis.md` |
-| Full Stack Engineer | T1 | Where the API design doc gets reviewed | `00-start-here/HOW-TASKS-WORK.md` |
+| Full Stack Engineer | T1 | How tasks work | `00-start-here/HOW-TASKS-WORK.md` |
 | Full Stack Engineer | T2 | The deliberately flawed auth service | `fullstack-engineer/t2-flawed-auth/` |
 | AI Engineer | T1, T2 | Your datasets | `ai-engineer/DATASETS.md` |
 | AI Engineer | T3, T5 | Free ways to get LLM access | `ai-engineer/t3-llm-access.md` |
@@ -36,7 +36,7 @@ Everything a task card calls "provided", "handed to you", "see the variant table
 | Cybersecurity | T2 | LedgerLite, the provided vulnerable app (lab only) | `cybersecurity/t2-vulnerable-app/` |
 | Cybersecurity | T3 | Three bad implementations and the review repo | `cybersecurity/t3-crypto-pack/` |
 | Cybersecurity | T4 | Your engagement target VM | `cybersecurity/t4-engagement-lab.md` |
-| Cybersecurity | T5 | Approved programmes and mentor sign-off | `cybersecurity/t5-approved-programmes.md` |
+| Cybersecurity | T5 | The practice route, and the rules for a real programme | `cybersecurity/t5-approved-programmes.md` |
 
 ## Something still missing?
 

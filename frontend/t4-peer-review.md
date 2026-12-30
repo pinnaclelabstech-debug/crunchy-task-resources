@@ -1,9 +1,9 @@
 # Frontend T4 — the peer review
 
-## Who reviews whom
+## Finding a partner
 
-- Your review partner is posted in the Frontend channel on Discord on the day Task 4 opens. Reviews are swapped in pairs; with an odd number of students, one trio reviews in a circle.
-- No partner yet three days after Task 4 opened? Reply to your Task 4 email or post in Discord, and a mentor will review you and assign you someone to review.
+- Anybody building a portfolio counts: somebody in your batch (ask in Discord), a classmate, a friend.
+- **No partner after three days? Do it alone, and it counts the same.** Pick a portfolio with public code on GitHub. Write your 5 comments about it in your own repo as `REVIEW-GIVEN.md`, with a link to the site. Don't open issues or pull requests on a stranger's repo for this. Then review your own site the same way, a day after you last touched it, in `REVIEW-OF-MINE.md`: 5 comments, and what you did about each.
 
 ## How it works
 
@@ -24,4 +24,4 @@
 
 Check at least: keyboard navigation, Lighthouse mobile scores, the write-ups, image sizes, and how the link preview looks when shared. Be specific, be kind, and suggest a fix where you can.
 
-Do your review early in the week. Your partner needs time to act on it, and so do you.
+Do your review early. Your partner needs time to act on it, and so do you.
